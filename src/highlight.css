@@ -1,0 +1,202 @@
+/*
+BSD 3-Clause License
+
+Copyright (c) 2006, Ivan Sagalaev.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+*/
+/* Token palettes from highlight.js GitHub themes (BSD-3-Clause).
+   Scoped to preview code; dark colors apply only on screen, so PDF uses light. */
+#output pre code.hljs {
+  color: #24292e;
+  background: transparent
+}
+#output pre code .hljs-doctag,
+#output pre code .hljs-keyword,
+#output pre code .hljs-meta .hljs-keyword,
+#output pre code .hljs-template-tag,
+#output pre code .hljs-template-variable,
+#output pre code .hljs-type,
+#output pre code .hljs-variable.language_ {
+  color: #d73a49
+}
+#output pre code .hljs-title,
+#output pre code .hljs-title.class_,
+#output pre code .hljs-title.class_.inherited__,
+#output pre code .hljs-title.function_ {
+  color: #6f42c1
+}
+#output pre code .hljs-attr,
+#output pre code .hljs-attribute,
+#output pre code .hljs-literal,
+#output pre code .hljs-meta,
+#output pre code .hljs-number,
+#output pre code .hljs-operator,
+#output pre code .hljs-variable,
+#output pre code .hljs-selector-attr,
+#output pre code .hljs-selector-class,
+#output pre code .hljs-selector-id {
+  color: #005cc5
+}
+#output pre code .hljs-regexp,
+#output pre code .hljs-string,
+#output pre code .hljs-meta .hljs-string {
+  color: #032f62
+}
+#output pre code .hljs-built_in,
+#output pre code .hljs-symbol {
+  color: #e36209
+}
+#output pre code .hljs-comment,
+#output pre code .hljs-code,
+#output pre code .hljs-formula {
+  color: #6a737d
+}
+#output pre code .hljs-name,
+#output pre code .hljs-quote,
+#output pre code .hljs-selector-tag,
+#output pre code .hljs-selector-pseudo {
+  color: #22863a
+}
+#output pre code .hljs-subst {
+  color: #24292e
+}
+#output pre code .hljs-section {
+  color: #005cc5;
+  font-weight: bold
+}
+#output pre code .hljs-bullet {
+  color: #735c0f
+}
+#output pre code .hljs-emphasis {
+  color: #24292e;
+  font-style: italic
+}
+#output pre code .hljs-strong {
+  color: #24292e;
+  font-weight: bold
+}
+#output pre code .hljs-addition {
+  color: #22863a;
+  background-color: #f0fff4
+}
+#output pre code .hljs-deletion {
+  color: #b31d28;
+  background-color: #ffeef0
+}
+@media screen {
+[data-theme="dark"] #output pre code.hljs {
+  color: #c9d1d9;
+  background: transparent
+}
+[data-theme="dark"] #output pre code .hljs-doctag,
+[data-theme="dark"] #output pre code .hljs-keyword,
+[data-theme="dark"] #output pre code .hljs-meta .hljs-keyword,
+[data-theme="dark"] #output pre code .hljs-template-tag,
+[data-theme="dark"] #output pre code .hljs-template-variable,
+[data-theme="dark"] #output pre code .hljs-type,
+[data-theme="dark"] #output pre code .hljs-variable.language_ {
+  color: #ff7b72
+}
+[data-theme="dark"] #output pre code .hljs-title,
+[data-theme="dark"] #output pre code .hljs-title.class_,
+[data-theme="dark"] #output pre code .hljs-title.class_.inherited__,
+[data-theme="dark"] #output pre code .hljs-title.function_ {
+  color: #d2a8ff
+}
+[data-theme="dark"] #output pre code .hljs-attr,
+[data-theme="dark"] #output pre code .hljs-attribute,
+[data-theme="dark"] #output pre code .hljs-literal,
+[data-theme="dark"] #output pre code .hljs-meta,
+[data-theme="dark"] #output pre code .hljs-number,
+[data-theme="dark"] #output pre code .hljs-operator,
+[data-theme="dark"] #output pre code .hljs-variable,
+[data-theme="dark"] #output pre code .hljs-selector-attr,
+[data-theme="dark"] #output pre code .hljs-selector-class,
+[data-theme="dark"] #output pre code .hljs-selector-id {
+  color: #79c0ff
+}
+[data-theme="dark"] #output pre code .hljs-regexp,
+[data-theme="dark"] #output pre code .hljs-string,
+[data-theme="dark"] #output pre code .hljs-meta .hljs-string {
+  color: #a5d6ff
+}
+[data-theme="dark"] #output pre code .hljs-built_in,
+[data-theme="dark"] #output pre code .hljs-symbol {
+  color: #ffa657
+}
+[data-theme="dark"] #output pre code .hljs-comment,
+[data-theme="dark"] #output pre code .hljs-code,
+[data-theme="dark"] #output pre code .hljs-formula {
+  color: #8b949e
+}
+[data-theme="dark"] #output pre code .hljs-name,
+[data-theme="dark"] #output pre code .hljs-quote,
+[data-theme="dark"] #output pre code .hljs-selector-tag,
+[data-theme="dark"] #output pre code .hljs-selector-pseudo {
+  color: #7ee787
+}
+[data-theme="dark"] #output pre code .hljs-subst {
+  color: #c9d1d9
+}
+[data-theme="dark"] #output pre code .hljs-section {
+  color: #1f6feb;
+  font-weight: bold
+}
+[data-theme="dark"] #output pre code .hljs-bullet {
+  color: #f2cc60
+}
+[data-theme="dark"] #output pre code .hljs-emphasis {
+  color: #c9d1d9;
+  font-style: italic
+}
+[data-theme="dark"] #output pre code .hljs-strong {
+  color: #c9d1d9;
+  font-weight: bold
+}
+[data-theme="dark"] #output pre code .hljs-addition {
+  color: #aff5b4;
+  background-color: #033a16
+}
+[data-theme="dark"] #output pre code .hljs-deletion {
+  color: #ffdcd7;
+  background-color: #67060c
+}
+}
+
+@media print {
+  #output pre:not(.mermaid) {
+    background: #f6f8fa;
+    color: #24292e;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  #output pre code {
+    background: transparent;
+    color: #24292e;
+  }
+}

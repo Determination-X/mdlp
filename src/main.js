@@ -4,6 +4,9 @@ import { marked } from 'marked';
 import DOMPurify from 'dompurify';
 import mermaid from 'mermaid';
 
+import { highlightCode } from './highlight.js';
+import './highlight.css';
+
 const MARKED_KATEX_EXTENSION_URL =
     'https://cdn.jsdelivr.net/npm/marked-katex-extension@5.1.4/+esm';
 const init = () => {
@@ -166,11 +169,13 @@ This web site is using ${"`"}markedjs/marked${"`"}.
 
         renderer.code = (token) => {
             const lang = (token.lang || '').match(/^\S*/)?.[0].toLowerCase();
-            if (lang !== 'mermaid') {
-                return renderCode(token);
+            if (lang === 'mermaid') {
+                return `<pre class="mermaid">${escapeHtml(token.text)}</pre>\n`;
             }
 
-            return `<pre class="mermaid">${escapeHtml(token.text)}</pre>\n`;
+            const highlighted = highlightCode(token.text.replace(/\n$/, ''), lang);
+            if (highlighted === null) return renderCode(token);
+            return `<pre><code class="hljs language-${escapeHtml(lang)}">${highlighted}\n</code></pre>\n`;
         };
 
         return renderer;
