@@ -1,25 +1,18 @@
-import hljs from 'highlight.js/lib/core';
-import javascript from 'highlight.js/lib/languages/javascript';
-import python from 'highlight.js/lib/languages/python';
-import java from 'highlight.js/lib/languages/java';
-import cpp from 'highlight.js/lib/languages/cpp';
-import bash from 'highlight.js/lib/languages/bash';
-import json from 'highlight.js/lib/languages/json';
-import xml from 'highlight.js/lib/languages/xml';
-import css from 'highlight.js/lib/languages/css';
-import sql from 'highlight.js/lib/languages/sql';
-import typescript from 'highlight.js/lib/languages/typescript';
-
-import c from 'highlight.js/lib/languages/c';
+import hljs from 'highlight.js/lib/common';
 import powershell from 'highlight.js/lib/languages/powershell';
+import dockerfile from 'highlight.js/lib/languages/dockerfile';
+import nginx from 'highlight.js/lib/languages/nginx';
+import apache from 'highlight.js/lib/languages/apache';
 
-// Register once at module initialization; built-in aliases include js, py,
-// c++, sh, ps1, html and ts. No automatic language detection.
+// Register additional languages not included in common.
 for (const [name, grammar] of Object.entries({
-    javascript, python, java, c, cpp, bash, powershell, json, xml, css, sql, typescript
+    powershell, dockerfile, nginx, apache
 })) {
     hljs.registerLanguage(name, grammar);
 }
+
+// Register additional aliases.
+hljs.registerAliases('pwsh', { languageName: 'powershell' });
 
 // Bound both entry count and retained source/output size during long sessions.
 const cache = new Map();

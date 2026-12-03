@@ -60,11 +60,11 @@ _You **can** combine them_
 
 ## Images
 
-![This is an alt text.](/image/Markdown-mark.svg "This is a sample image.")
+![This is an alt text.](https://determination-x.github.io/mdlp/image/Markdown-mark.svg "This is a sample image.")
 
 ## Links
 
-You may be using [Markdown Live Preview](https://markdownlivepreview.com/).
+You may be using [Markdown Live Preview](https://determination-x.github.io/mdlp/).
 
 ## Blockquotes
 
@@ -87,6 +87,24 @@ let message = 'Hello world';
 alert(message);
 ${"`"}${"`"}${"`"}
 
+## Diff
+
+${"`"}${"`"}${"`"}diff
+diff --git a/main.js b/main.js
+--- a/main.js
++++ b/main.js
+@@ -1,2 +1,2 @@
+-let message = 'Hello world';
++let message = 'Hello Markdown Live Preview!';
+ alert(message);
+${"`"}${"`"}${"`"}
+
+## Blocks of LaTeX
+
+$$
+\\int_0^1 x^2 \\, dx = \\frac{1}{3}
+$$
+
 ## Mermaid diagrams
 ${"`"}${"`"}${"`"}mermaid
 graph TD
@@ -98,6 +116,10 @@ ${"`"}${"`"}${"`"}
 ## Inline code
 
 This web site is using ${"`"}markedjs/marked${"`"}.
+
+## Inline LaTeX
+
+This web site is using $KaTeX$.
 `;
 
     self.MonacoEnvironment = {
@@ -142,6 +164,7 @@ This web site is using ${"`"}markedjs/marked${"`"}.
             const scrollTop = e.scrollTop;
             const scrollHeight = e.scrollHeight;
             const height = editor.getLayoutInfo().height;
+
 
             const maxScrollTop = scrollHeight - height;
             const scrollRatio = scrollTop / maxScrollTop;
@@ -632,6 +655,10 @@ This web site is using ${"`"}markedjs/marked${"`"}.
     };
 
     // ----- entry point -----
+    monaco.languages.register({
+        id: 'powershell',
+        aliases: ['PowerShell', 'pwsh']
+    });
     let lastContent = loadLastContent();
     let editor = setupEditor();
     if (typeof lastContent === 'string') {
