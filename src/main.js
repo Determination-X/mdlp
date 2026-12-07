@@ -6,9 +6,8 @@ import mermaid from 'mermaid';
 
 import { highlightCode } from './highlight.js';
 import './highlight.css';
+import 'katex/dist/katex.min.css';
 
-const MARKED_KATEX_EXTENSION_URL =
-    'https://cdn.jsdelivr.net/npm/marked-katex-extension@5.1.4/+esm';
 const init = () => {
     let hasEdited = false;
     let scrollBarSync = false;
@@ -688,7 +687,7 @@ This web site is using $KaTeX$.
     setupDivider();
 
     // Load KaTeX extension for mathematical expressions
-    import(MARKED_KATEX_EXTENSION_URL)
+    import('marked-katex-extension')
         .then(({ default: markedKatex }) => {
             marked.use(markedKatex({
                 throwOnError: false,
