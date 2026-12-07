@@ -163,6 +163,7 @@ footer {
 }
 
 #preview.column {
+  position: relative;
   overflow-y: scroll;
   white-space: normal;
 }
